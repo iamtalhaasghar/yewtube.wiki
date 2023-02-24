@@ -12,3 +12,6 @@ Install following development packages first:
 ```
 sudo dnf install "pkgconfig(dbus-1)" glib2.x86_64 python3-devel cairo-devel.x86_64 gobject-introspection-devel cairo-gobject-devel
 ```
+
+### 3. How to update `yt-dlp` to latest version?
+`pipx runpip yewtube install -U yt-dlp`
